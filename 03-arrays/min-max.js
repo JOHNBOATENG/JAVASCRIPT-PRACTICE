@@ -41,3 +41,4 @@ const numbers = [23, 2, 3, 4, 5, 19, 39, 12, 1];
 console.log("Largest:", findLargest(numbers));
 console.log("Smallest:", findSmallest(numbers));
 console.log("Second largest distinct value:", findSecondLargest(numbers));
+
